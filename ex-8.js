@@ -375,4 +375,12 @@ const bills = [
 
 // Start coding here
 
-const totalPaidByLocation;
+const totalPaidByLocation = bills.map(value => [value?.location,value?.total]).reduce((acc,value) => 
+    { if(acc[value[0]] === undefined) {
+        acc[value[0]] = value[1]
+    } else {
+        acc[value[0]] += value[1]
+    }
+    return acc
+},{});
+console.log(totalPaidByLocation)

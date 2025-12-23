@@ -374,4 +374,5 @@ const bills = [
 ];
 
 // Start coding here
-const billMembers;
+const billMembers = bills.filter(value => value.member !== null).map(value => value.member.name);
+console.log(billMembers)

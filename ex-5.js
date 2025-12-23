@@ -1,7 +1,7 @@
 let crimeRecordNames = ["Theodora Milenko", "Tinashe Benigno", "Mahalia Priyanka", "Maisy Sudhir"];
 
 function searchCrimeRecord(name) {
-  // Start coding here
+    return crimeRecordNames.filter(value => value === name).length === 0? `${name} has no crime record`:`${name} has crime record !!!`
 }
 
 //ผลลัพธ์ที่ควรได้จาก Example case
